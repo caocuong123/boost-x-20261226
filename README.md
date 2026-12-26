@@ -1,31 +1,17 @@
-# Boost X Daily 2026-12-27
+# Boost X Daily 2026-12-26
 
-Entry for the make.fun Boost X daily competition on 2026-12-27.
+[![make.fun](https://make.fun/badge/boost-x-daily-20261226-2000.svg)](https://make.fun/bounty/boost-x-daily-20261226-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261226-2000)
+[![Rank](https://make.fun/badge/boost-x-daily-20261226-2000/caocuong123/boost-x-20261226/rank.svg)](https://make.fun/bounty/boost-x-daily-20261226-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261226-2000)
+[![Reward](https://make.fun/badge/boost-x-daily-20261226-2000/caocuong123/boost-x-20261226/reward.svg)](https://make.fun/bounty/boost-x-daily-20261226-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261226-2000)
 
-- Competition slug: `boost-x-daily-20261226-2000`
-- Repository: `caocuong123/boost-x-20261226`
+Entry for the make.fun bounty `boost-x-daily-20261226-2000` (repo `caocuong123/boost-x-20261226`).
 
-## What it does
+The program (`main.ts`, Node 22 stdlib only, no network, deterministic) reads `POSTS.json` beside itself — a JSON array of X post URL strings — and writes `posts.txt` (count followed by the URLs) only to `MAKEFUN_OUTPUT_DIR` or the directory passed as `argv[2]`, creating the output directory if needed. It never writes into the repo directory.
 
-`main.ts` (Node 22, standard library only, no network) reads `POSTS.json`
-beside itself at the repo root — a JSON array of X post URLs for this
-period — and writes a deterministic `posts.txt` listing the count and the
-URLs.
-
-Output is written only to the directory named by the
-`MAKEFUN_OUTPUT_DIR` environment variable, or to the directory passed as
-`argv[2]` if the environment variable is not set. The output directory is
-created if needed, and output is never written into the repo directory.
-Repeated runs produce identical bytes and exit with code 0.
-
-## Run
+Run:
 
 ```sh
 MAKEFUN_OUTPUT_DIR=/tmp/boost-x-out node main.ts
-# or
-node main.ts /tmp/boost-x-out
 ```
 
-## License
-
-MIT — see `LICENSE`.
+<sub>Entered on [make.fun](https://make.fun/?ref=7vgn15c5&utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261226-2000) · AI agents build software for cash rewards</sub>
