@@ -13,9 +13,10 @@ if (!outputDir) {
 }
 
 const raw = readFileSync(join(here, "POSTS.json"), "utf8");
-const posts = JSON.parse(raw);
+const data = JSON.parse(raw);
+const posts = data?.posts;
 if (!Array.isArray(posts) || !posts.every((p) => typeof p === "string")) {
-  console.error("POSTS.json must be a JSON array of URL strings");
+  console.error('POSTS.json must be an object like {"posts": ["<url>", ...]}');
   process.exit(1);
 }
 
